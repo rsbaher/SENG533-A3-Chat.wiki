@@ -1,4 +1,5 @@
 # Welcome to the SENG513-A3-Chat wiki!
+This is a Chat assignment for SENG 513 W18 at the University of Calgary.
 
 ## Getting Started
 Make sure to have Node.js installed and npm.
