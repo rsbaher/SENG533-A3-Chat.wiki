@@ -9,3 +9,8 @@ Clone this repo and run npm to get started!
     Enter command: node index.js
     Open a browser and enter: http://localhost:3000/
 Now Chatting can begin!
+
+send: 
+/start to begin
+/nick to change  nick
+/nickColour to change colour
